@@ -1,27 +1,34 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Leaf, Recycle, FileCheck } from "lucide-react";
-import service1 from "@/assets/service-1.jpg";
-import service2 from "@/assets/service-2.jpg";
-import service3 from "@/assets/service-3.jpg";
+import { Wrench, Bug, Droplets, Truck } from "lucide-react";
+import serviceDesobstrucao from "@/assets/service-desobstrucao.jpg";
+import servicePragas from "@/assets/service-pragas.jpg";
+import serviceFossa from "@/assets/service-fossa.jpg";
+import serviceResiduos from "@/assets/service-residuos.jpg";
 
 const services = [
   {
-    icon: Leaf,
-    title: "Energia Renovável",
-    description: "Consultoria em energia limpa e implementação de soluções sustentáveis para sua empresa.",
-    image: service1,
+    icon: Wrench,
+    title: "Desobstrução",
+    description: "Desentupimento profissional de tubulações, esgotos e sistemas de drenagem com equipamentos modernos.",
+    image: serviceDesobstrucao,
   },
   {
-    icon: Recycle,
-    title: "Gestão de Resíduos",
-    description: "Programas completos de reciclagem e descarte consciente de materiais.",
-    image: service2,
+    icon: Bug,
+    title: "Controle de Pragas",
+    description: "Eliminação e prevenção de pragas urbanas com métodos seguros e eficazes.",
+    image: servicePragas,
   },
   {
-    icon: FileCheck,
-    title: "Consultoria Ambiental",
-    description: "Análise e adequação às normas ambientais com expertise e compromisso.",
-    image: service3,
+    icon: Droplets,
+    title: "Limpeza de Fossa",
+    description: "Limpeza e manutenção de fossas sépticas com equipamentos especializados e descarte adequado.",
+    image: serviceFossa,
+  },
+  {
+    icon: Truck,
+    title: "Transporte de Resíduos",
+    description: "Coleta e transporte especializado de resíduos com destinação ambientalmente correta.",
+    image: serviceResiduos,
   },
 ];
 
@@ -38,7 +45,7 @@ const Services = () => {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services.map((service, index) => (
             <Card 
               key={index} 
