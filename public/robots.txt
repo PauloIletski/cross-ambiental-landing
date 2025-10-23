@@ -1,14 +1,19 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
 User-agent: *
 Allow: /
+
+# Sitemap para melhor indexação
+Sitemap: https://crossambiental.com.br/sitemap.xml
+
+# Priorizar páginas importantes
+Allow: /
+Allow: /#servicos
+Allow: /#sobre
+Allow: /#impacto
+Allow: /#clientes
+
+# Permitir indexação de imagens
+Allow: /images/
+Allow: /favicon.ico
+
+# Crawl-delay para evitar sobrecarga
+Crawl-delay: 1

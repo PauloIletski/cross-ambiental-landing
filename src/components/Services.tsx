@@ -1,34 +1,31 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Wrench, Bug, Droplets, Truck } from "lucide-react";
-import serviceDesobstrucao from "@/assets/service-desobstrucao.jpg";
-import servicePragas from "@/assets/service-pragas.jpg";
-import serviceFossa from "@/assets/service-fossa.jpg";
-import serviceResiduos from "@/assets/service-residuos.jpg";
+import Image from "next/image";
 
 const services = [
   {
     icon: Wrench,
     title: "Desobstrução",
     description: "Desentupimento profissional de tubulações, esgotos e sistemas de drenagem com equipamentos modernos.",
-    image: serviceDesobstrucao,
+    image: "/images/service-desobstrucao.jpg",
   },
   {
     icon: Bug,
     title: "Controle de Pragas",
     description: "Eliminação e prevenção de pragas urbanas com métodos seguros e eficazes.",
-    image: servicePragas,
+    image: "/images/service-pragas.jpg",
   },
   {
     icon: Droplets,
     title: "Limpeza de Fossa",
     description: "Limpeza e manutenção de fossas sépticas com equipamentos especializados e descarte adequado.",
-    image: serviceFossa,
+    image: "/images/service-fossa.jpg",
   },
   {
     icon: Truck,
     title: "Transporte de Resíduos",
     description: "Coleta e transporte especializado de resíduos com destinação ambientalmente correta.",
-    image: serviceResiduos,
+    image: "/images/service-residuos.jpg",
   },
 ];
 
@@ -41,7 +38,7 @@ const Services = () => {
             Nossos <span className="text-gradient">Serviços</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Soluções completas para tornar sua empresa mais sustentável e ambientalmente responsável
+          Transformamos espaços de forma segura e sustentável, oferecendo serviços profissionais que eliminam pragas, resíduos e problemas, garantindo saúde e tranquilidade para empresas, condomínios e residências.
           </p>
         </div>
         
@@ -53,10 +50,12 @@ const Services = () => {
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="relative h-48 overflow-hidden">
-                <img 
+                <Image 
                   src={service.image} 
                   alt={service.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  fill
+                   sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw"
+                  className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent opacity-60" />
               </div>

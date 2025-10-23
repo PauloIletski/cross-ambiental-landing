@@ -1,21 +1,31 @@
-import { Target, Heart, Globe } from "lucide-react";
+import { Target, Heart, Globe, MedalIcon, User } from "lucide-react";
 
 const values = [
   {
     icon: Target,
     title: "Missão",
-    description: "Promover soluções ambientais que transformem empresas e protejam nosso planeta.",
+    description: "Oferecemos inovação e excelência em cada serviço, cuidando da nossa equipe e atendendo cada cliente de forma única.",
   },
   {
     icon: Heart,
     title: "Valores",
-    description: "Compromisso, inovação e respeito ao meio ambiente em cada projeto.",
+    description: "Nosso compromisso é suprir as necessidades dos clientes com soluções inovadoras e confiáveis, sendo referência em todo o Brasil.",
   },
   {
     icon: Globe,
     title: "Visão",
-    description: "Ser referência em sustentabilidade e impacto ambiental positivo.",
+    description: "Ser referência em serviços inovadores e de qualidade, entregando profissionalismo, eficiência e transparência em cada atendimento.",
   },
+  {
+    icon: MedalIcon ,
+    title: "Política de Qualidade",
+    description: "Excelência em serviços, segurança e sustentabilidade, com responsabilidade ambiental e total transparência",
+  },
+  {
+    icon: User ,
+    title: "Responsabilidade Social",
+    description: "Promovemos qualidade de vida através de serviços sustentáveis e certificados em dedetização, limpeza, jardinagem e higienização.",
+  }
 ];
 
 const Mission = () => {
@@ -27,23 +37,22 @@ const Mission = () => {
             Nosso <span className="text-gradient">Propósito</span>
           </h2>
           <p className="text-lg text-muted-foreground">
-            Acreditamos que empresas podem ser agentes de mudança positiva. Nossa missão é 
-            tornar a sustentabilidade acessível, prática e lucrativa para todos.
+          Compromisso com a sustentabilidade, respeito às pessoas e eficiência em cada solução que oferecemos.
           </p>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
           {values.map((value, index) => (
             <div 
               key={index}
-              className="text-center p-8 rounded-xl bg-card border border-border hover:shadow-medium transition-all duration-300 animate-fade-in-up"
+              className="text-center p-6 rounded-xl bg-card border border-border hover:shadow-medium transition-all duration-300 animate-fade-in-up"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                <value.icon className="w-8 h-8 text-primary" />
+              <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 mb-4">
+                <value.icon className="w-7 h-7 text-primary" />
               </div>
-              <h3 className="text-2xl font-semibold mb-4">{value.title}</h3>
-              <p className="text-muted-foreground">{value.description}</p>
+              <h3 className="text-xl font-semibold mb-3">{value.title}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">{value.description}</p>
             </div>
           ))}
         </div>
