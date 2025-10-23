@@ -7,7 +7,11 @@ import { TooltipProvider } from "@/components/ui/tooltip"
 import { Providers } from './providers'
 import StructuredData from './components/StructuredData'
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({ 
+  subsets: ['latin'],
+  display: 'swap',
+  fallback: ['system-ui', 'arial']
+})
 
 export const metadata: Metadata = {
   title: 'Cross Ambiental - Desentupimento em Barretos e Região | Controle de Pragas 24h',
